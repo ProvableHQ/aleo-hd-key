@@ -2,6 +2,14 @@
 Aleo HD Key
 =====
 
+**⚠️ WARNING: This repository is no longer maintained. Active development moved to the [ProvableHQ Aleo Dev Toolkit](https://github.com/ProvableHQ/aleo-dev-toolkit).**
+
+This package uses an outdated (legacy) Aleo derivation path: `m/44'/0'/{index}'/0'`.
+
+The current Aleo coin type in [SLIP-0044](https://github.com/satoshilabs/slips/blob/master/slip-0044.md) is `683`, so the current standard path is: `m/44'/683'/{index}'/0'`.
+
+------------
+
 Seed Derivation for `aleo`
 
 The goal of this library is to safely generate deterministic seeds for use with the Aleo SDK.
